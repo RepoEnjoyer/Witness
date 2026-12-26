@@ -1,0 +1,98 @@
+Build me a fully functional Windows desktop application called Witness.exe, inspired by the attached reference image. It should feature a mysterious, highly detailed, animated red eye that feels alive, intelligent, and almost conscious.
+
+The application should look like something running on an advanced classified computer system, with a dark, ominous, sophisticated aesthetic.
+
+VISUAL DESIGN
+• A single massive crimson-red eye centred against a pitch-black background.
+• A sharp, vertical, reptilian black pupil that dynamically changes shape.
+• Highly detailed procedural iris fibres, organic textures, blood vessels, reflections and depth.
+• Realistic eyelids that naturally deform around the eyeball.
+• A combination of ASCII art, digital particles, pixelated rendering and realistic organic movement, matching the reference image.
+• Thousands of tiny independent red particles that form the eye and occasionally drift away before being pulled back in.
+• Subtle CRT scanlines, digital interference, bloom, chromatic aberration and atmospheric noise.
+• Deep blacks, blood reds and occasional bright white reflections.
+• Minimal, tiny technical typography around the edges of the window.
+• No unnecessary menus, buttons or distracting interface elements.
+
+EYE BEHAVIOUR
+The eye should behave like a living creature with its own personality.
+
+• Randomly look around the screen with natural, rapid eye movements.
+• Occasionally stare directly at the viewer for an unsettling amount of time.
+• Smoothly track the user's mouse cursor, even outside the application window.
+• Become curious when the cursor approaches.
+• React to sudden mouse movements with rapid pupil contraction.
+• Naturally dilate and constrict its pupil at irregular intervals.
+• Perform realistic blinking, including slow blinks, double blinks and partial blinks.
+• Occasionally narrow its eyelids as if suspicious.
+• Widen its eye when startled.
+• Include subtle involuntary movements, micro-saccades and breathing-like motion.
+• Slowly become tired or dormant when the user is inactive.
+• Immediately react when activity resumes.
+
+SPECIAL ANIMATIONS
+Include rare, visually impressive animations that occur unpredictably.
+
+• The eye dissolves into thousands of digital particles before reconstructing itself.
+• The pupil expands until almost the entire eye becomes black.
+• The iris briefly develops intricate rotating geometric patterns.
+• A horizontal digital glitch temporarily distorts the eye.
+• The eye closes completely before reopening with an intense red glow.
+• A wave of energy travels outward through the iris.
+• A scanning animation passes across the screen.
+• The eye briefly appears to lose focus before snapping directly toward the viewer.
+• A heartbeat-like pulse travels through the surrounding particles.
+
+These animations should be uncommon enough to feel special. Avoid repetitive or predictable animation loops.
+
+INTELLIGENT BEHAVIOURAL SYSTEM
+Create an internal state machine with different emotional states.
+
+• Idle
+• Curious
+• Observing
+• Suspicious
+• Alert
+• Agitated
+• Dormant
+• Awakening
+
+Each state should influence pupil size, blinking frequency, movement speed, eyelid position, particle intensity and overall brightness. Transitions should feel seamless and organic.
+
+INTERFACE
+• Borderless, resizable desktop window.
+• Double-click to enter fullscreen.
+• Optional always-on-top mode.
+• Optional transparent background mode.
+• Minimal cybersecurity-inspired HUD with subtle animated diagnostics.
+• Small live indicators for neural activity, focus, system state and frame rate.
+• Press H to hide all interface elements.
+• Press G to trigger a glitch.
+• Press B to blink.
+• Press Space to trigger a random special animation.
+• Press Esc to exit fullscreen or close the application.
+• Right-click to access a minimal settings menu.
+
+TECHNICAL REQUIREMENTS
+• Use GPU-accelerated rendering with custom GLSL shaders or an equivalent high-performance rendering system.
+• Target smooth 60–144 FPS.
+• Support different screen resolutions, including 1080p, 1440p and 4K.
+• Generate the eye procedurally with genuine depth and lighting.
+• Avoid simply moving or stretching a static image.
+• Use physically convincing acceleration, deceleration and easing.
+• Optimize CPU and GPU consumption when minimized or inactive.
+• Operate completely offline.
+• No webcam, microphone, internet connection or personal data collection.
+• Package everything into a standalone Windows .exe that requires no additional software installation.
+
+DELIVERABLES
+Provide the complete working application, source code, shaders, assets and a compiled Windows executable. Test the application and resolve any rendering or functionality issues before delivering it.
+
+CREATIVE DIRECTION
+I want this to feel like an ancient digital intelligence trapped inside a computer. Something beautiful, intimidating, mysterious and technically impressive.
+
+The eye should feel like it is studying me.
+
+Prioritize visual quality, organic movement, intricate detail and atmosphere above everything else. Make it impressive enough that someone seeing it running on my monitor would immediately ask what it is.
+
+Use the attached image as the primary visual reference, but elevate the quality significantly. Do not settle for a basic animated circle with a pupil. Build a polished, cinematic, interactive digital organism.
